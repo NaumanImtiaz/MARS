@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background-color: #131722;
+  color: #e6edf7;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  min-width: 100%;
+  background: #131722;
+}
+
+body {
+  @apply m-0 overflow-x-hidden antialiased;
+  background:
+    radial-gradient(circle at top, rgba(38, 166, 154, 0.14), transparent 24%),
+    radial-gradient(circle at right, rgba(87, 168, 255, 0.08), transparent 22%),
+    #131722;
+  color: #e6edf7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(18, 22, 32, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 134, 155, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(38, 166, 154, 0.6);
+}
+
+.glass-panel {
+  background: rgba(30, 34, 45, 0.9);
+  border: 1px solid rgba(42, 46, 57, 0.95);
+  box-shadow: 0 16px 32px rgba(2, 6, 23, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.grid-scan {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.terminal-text {
+  text-shadow: 0 0 18px rgba(38, 166, 154, 0.5);
+}
+
+.data-pill {
+  @apply inline-flex items-center rounded-full border border-[#2a2e39] bg-[#0d111b] px-2 py-1 text-[10px] font-medium uppercase tracking-[0.18em] text-slate-300;
+}
+
+.status-dot {
+  @apply inline-block h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_rgba(16,185,129,0.9)];
+}
+
+.neon-border {
+  box-shadow: 0 0 0 1px rgba(38, 166, 154, 0.25), 0 0 18px rgba(38, 166, 154, 0.12);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
